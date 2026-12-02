@@ -1,0 +1,15 @@
+.git
+.venv
+.env
+.pytest_cache
+**/__pycache__
+**/*.pyc
+artifacts
+tests
+check_*.py
+*.md
+Dockerfile
+docker-compose.yml
+# Regenerated inside the image so they match its scikit-learn version.
+sample_models/*.pkl
+sample_models/*.onnx
